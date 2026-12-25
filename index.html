@@ -62,7 +62,7 @@
   nav.toc li{border-bottom:1px solid var(--line);}
   nav.toc li.num{counter-increment:m;}
   nav.toc li:last-child{border-bottom:none;}
-  nav.toc a{display:flex;align-items:center;gap:9px;flex-wrap:wrap;
+  nav.toc a{display:flex;align-items:center;gap:9px;flex-wrap:nowrap;
     padding:11px 2px;text-decoration:none;color:var(--ink);font-size:15.5px;line-height:1.5;}
   nav.toc li.num a::before{content:counter(m);flex:none;width:22px;height:22px;line-height:22px;text-align:center;
     background:var(--ink);color:var(--paper);font-size:12px;font-weight:700;border-radius:50%;}
@@ -71,7 +71,7 @@
   nav.toc a:hover{color:#1B5E8A;}
   nav.toc .n{font-size:12px;letter-spacing:.06em;border:1px solid var(--ink-soft);
     color:var(--ink-soft);padding:0 6px;border-radius:2px;}
-  nav.toc em{font-style:normal;font-size:12px;color:var(--alert);border:1px solid var(--alert);padding:0 6px;border-radius:2px;}
+  nav.toc em{font-style:normal;flex:none;font-size:12px;color:var(--alert);border:1px solid var(--alert);padding:0 6px;border-radius:2px;}
 
   /* やること3つ */
   .overview{background:#fff;border:2px solid var(--ink);border-radius:4px;padding:22px 20px 18px;margin:28px 0 30px;}
@@ -324,7 +324,7 @@
       <li class="num"><a href="#step2">スマホに追加する<em>Aの方</em></a></li>
       <li class="num"><a href="#step3">Google Chatアプリを入れる</a></li>
       <li class="num"><a href="#step4">通知をオンにする</a></li>
-      <li class="num"><a href="#step5">アドレスをミサキカクに送る</a></li>
+      <li class="num"><a href="#step5">スペース招待フォームにアドレスを入力する</a></li>
       <li class="num"><a href="#step6">出演者登録フォームに入力する</a></li>
       <li class="plain"><a href="#faq">よくあるご質問</a></li>
       <li class="plain"><a href="#contact">困ったときの連絡先</a></li>
@@ -609,7 +609,7 @@
   <section class="step" id="step5">
     <div class="step-head">
       <span class="step-no">手順5</span>
-      <h2>アドレスをミサキカクに送る</h2>
+      <h2>スペース招待フォームにアドレスを入力する</h2>
       <span class="who all">全員</span>
     </div>
     <p class="why"><b>ここはご自身では完了できません。</b>　Google Chatの仕組み上、こちらから招待をお送りしないと参加できません。リンクを配ることができないため、<b>お使いになるメールアドレスをお知らせいただく必要があります</b>。Aの方も、Bの方も同じです。</p>
@@ -624,7 +624,7 @@
 
     <h3 class="mini2">フォームに貼り付けて送る</h3>
     <div class="storelinks">
-      <a class="store" href="https://docs.google.com/forms/d/e/1FAIpQLSeR9e4HHXmsalK6WqIiUnF0T2iw3W5trOIzVsaTjJ-0Jiuf7Q/viewform" target="_blank" rel="noopener">連絡先を登録する<span>Googleフォームを開く</span></a>
+      <a class="store" href="https://docs.google.com/forms/d/e/1FAIpQLSeR9e4HHXmsalK6WqIiUnF0T2iw3W5trOIzVsaTjJ-0Jiuf7Q/viewform" target="_blank" rel="noopener">スペース招待フォームを開く<span>Googleフォームを開く</span></a>
     </div>
     <ol class="steps">
       <li>上のボタンから登録フォームを開きます。</li>
@@ -827,7 +827,7 @@
 
   <footer>
     ミサキカク<br>
-    最終更新：2026年11月17日
+    最終更新：2026年12月25日
   </footer>
 </div>
 
