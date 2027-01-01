@@ -214,6 +214,7 @@
   a.store:focus-visible{outline:3px solid var(--lamp);outline-offset:2px;}
   .taphint{margin:0;text-align:center;font-size:14px;color:var(--ink);}
   a.store.formbtn{background:var(--lamp);color:var(--ink);border-radius:999px;padding:17px 16px;text-align:center;box-shadow:0 4px 0 #B98A22;margin-bottom:12px;}
+  a.store.formbtn span{color:var(--ink);}
   a.store.formbtn:hover{background:#F0C36A;}
   a.store.formbtn:active{transform:translateY(3px);box-shadow:0 1px 0 #B98A22;}
   a.store.formbtn:focus-visible{outline-color:var(--ink);}
@@ -302,7 +303,7 @@
     <ol>
       <li>
         <span class="ov-t">お仕事用のアカウントで Google Chat を使えるようにする</span>
-        <span class="ov-d"><span class="ov-step">手順1〜4</span>お仕事用のGoogleアカウントを用意し、アプリを入れて通知をオンにします。</span>
+        <span class="ov-d"><span class="ov-step">手順1〜4</span>お仕事用のGoogleアカウントを用意し、アプリを入れて、メッセージが届いたときの通知をオンにします。</span>
       </li>
       <li>
         <span class="ov-t">スペース招待フォームにアドレスを入力する</span>
@@ -323,7 +324,7 @@
       <li class="num"><a href="#step1">芸名用のアカウントを作る<em>Aの方</em></a></li>
       <li class="num"><a href="#step2">スマホに追加する<em>Aの方</em></a></li>
       <li class="num"><a href="#step3">Google Chatアプリを入れる</a></li>
-      <li class="num"><a href="#step4">通知をオンにする</a></li>
+      <li class="num"><a href="#step4">Google Chatの通知をオンにする</a></li>
       <li class="num"><a href="#step5">スペース招待フォームにアドレスを入力する</a></li>
       <li class="num"><a href="#step6">関係者登録フォームに入力する</a></li>
       <li class="plain"><a href="#faq">よくあるご質問</a></li>
@@ -527,8 +528,9 @@
     <ol class="steps">
       <li>下のボタンから、お使いのスマホのストアを開きます。
         <div class="storelinks">
-          <a class="store" href="https://apps.apple.com/jp/app/google-chat/id1163852619" target="_blank" rel="noopener">iPhoneの方はこちら<span>App Store で開く</span></a>
-          <a class="store" href="https://play.google.com/store/apps/details?id=com.google.android.apps.dynamite" target="_blank" rel="noopener">Androidの方はこちら<span>Google Play で開く</span></a>
+          <p class="taphint">▼ お使いのスマホをタップ</p>
+          <a class="store formbtn" href="https://apps.apple.com/jp/app/google-chat/id1163852619" target="_blank" rel="noopener">iPhoneの方はこちら　›<span>App Store で開く</span></a>
+          <a class="store formbtn" href="https://play.google.com/store/apps/details?id=com.google.android.apps.dynamite" target="_blank" rel="noopener">Androidの方はこちら　›<span>Google Play で開く</span></a>
         </div>
         <span class="note">リンクが開かない場合は、ストアで <b>「Google Chat」</b> と検索してください。白地に、青・赤・黄・緑の吹き出しのアイコンです。似た名前のアプリがあるので、提供元が「Google LLC」であることを確かめてください。</span></li>
       <li>インストールして開きます。</li>
@@ -567,20 +569,30 @@
   <section class="step" id="step4">
     <div class="step-head">
       <span class="step-no">手順4</span>
-      <h2>通知をオンにする</h2>
+      <h2>Google Chatの通知をオンにする</h2>
       <span class="who all">全員</span>
     </div>
-    <p class="why"><b>ここがいちばん大事です。</b>　通知が届かないと、稽古日の変更やお支払いのご連絡に気づけません。トラブルの原因の大半がここです。</p>
+    <p class="why"><b>ここがいちばん大事です。</b>　Google Chatに<b>メッセージが届いたとき、スマホに知らせてもらうための設定</b>です。通知が届かないと、稽古日の変更やお支払いのご連絡に気づけません。トラブルの原因の大半がここです。</p>
 
+    <p>設定する場所は<b>2か所</b>あります。両方オンにしないと届きません。</p>
+
+    <h3 class="mini2">1か所目：Google Chatアプリの中</h3>
     <ol class="steps">
-      <li>Google Chatアプリで、右上のアイコン → <kbd>設定</kbd> を開きます。</li>
-      <li>お仕事用アカウントを選び、<kbd>通知</kbd> をタップして<b>オン</b>にします。</li>
-      <li>次に<b>スマホ本体の設定</b>を開きます。
+      <li>Google Chatアプリを開き、<b>左上の三本線 <kbd>☰</kbd></b> をタップします。</li>
+      <li><kbd>設定</kbd> をタップします。
+        <span class="note">アカウントの一覧が出たときは、お仕事用アカウントを選んでください。</span></li>
+      <li>「通知」のところにあるスイッチを<b>オン</b>にします。
+        <span class="note">iPhone：「チャットの通知」<br>Android：「モバイル通知」</span></li>
+    </ol>
+    <figure class="mock"><svg viewBox="0 0 378 330" role="img" aria-label="チャットアプリの左上の三本線から設定を開き、通知をオンにする図" xmlns="http://www.w3.org/2000/svg" font-family="inherit"><g transform="translate(0,0)"><rect x="2" y="2" width="176" height="326" rx="22" fill="#16283C"/><rect x="10" y="26" width="160" height="286" rx="6" fill="#FAFAF7"/><rect x="70" y="11" width="40" height="5" rx="3" fill="#0E1A28"/><circle cx="30" cy="216" r="8" fill="#E9E6DE"/><rect x="44" y="210" width="90" height="6" rx="3" fill="#E9E6DE"/><rect x="44" y="220" width="60" height="6" rx="3" fill="#E9E6DE"/><circle cx="30" cy="242" r="8" fill="#E9E6DE"/><rect x="44" y="236" width="90" height="6" rx="3" fill="#E9E6DE"/><rect x="44" y="246" width="60" height="6" rx="3" fill="#E9E6DE"/><circle cx="30" cy="268" r="8" fill="#E9E6DE"/><rect x="44" y="262" width="90" height="6" rx="3" fill="#E9E6DE"/><rect x="44" y="272" width="60" height="6" rx="3" fill="#E9E6DE"/><path d="M24 41h13M24 46h13M24 51h13" stroke="#16283C" stroke-width="2"/><circle cx="30.5" cy="46" r="13" fill="none" stroke="#E8B647" stroke-width="3.5"/><rect x="50" y="37" width="56" height="19" rx="9" fill="#E8B647"/><text x="78.0" y="50.5" font-size="10.5" fill="#16283C" font-weight="700" text-anchor="middle">①タップ</text><rect x="18" y="72" width="112" height="120" rx="8" fill="#FFFFFF" stroke="#DCD8CE"/><rect x="30" y="86" width="70" height="6" rx="3" fill="#E9E6DE"/><rect x="30" y="104" width="56" height="6" rx="3" fill="#E9E6DE"/><text x="30" y="139" font-size="11" fill="#16283C" font-weight="700" text-anchor="start">⚙ 設定</text><rect x="22" y="122" width="104" height="26" rx="8" fill="none" stroke="#E8B647" stroke-width="3.5"/><rect x="46" y="154" width="56" height="19" rx="9" fill="#E8B647"/><text x="74.0" y="167.5" font-size="10.5" fill="#16283C" font-weight="700" text-anchor="middle">②設定</text></g><g transform="translate(198,0)"><rect x="2" y="2" width="176" height="326" rx="22" fill="#16283C"/><rect x="10" y="26" width="160" height="286" rx="6" fill="#FAFAF7"/><rect x="70" y="11" width="40" height="5" rx="3" fill="#0E1A28"/><rect x="10" y="26" width="160" height="34" rx="6" fill="#F1EFE9"/><text x="22" y="48" font-size="11.5" fill="#16283C" font-weight="700" text-anchor="start">設定</text><text x="22" y="80" font-size="10" fill="#4A5B6E" font-weight="400" text-anchor="start">お仕事用（芸名）</text><rect x="18" y="90" width="144" height="34" rx="6" fill="#FFFFFF" stroke="#DCD8CE" stroke-width="1"/><text x="28" y="111" font-size="11.5" fill="#16283C" font-weight="700" text-anchor="start">通知</text><rect x="118" y="99" width="36" height="18" rx="9" fill="#2E6B4F"/><circle cx="145" cy="108" r="7" fill="#fff"/><text x="100" y="111" font-size="9.5" fill="#2E6B4F" font-weight="700" text-anchor="middle">オン</text><rect x="14" y="86" width="152" height="42" rx="8" fill="none" stroke="#E8B647" stroke-width="3.5"/><rect x="51.0" y="134" width="78" height="19" rx="9" fill="#E8B647"/><text x="90.0" y="147.5" font-size="10.5" fill="#16283C" font-weight="700" text-anchor="middle">③オンにする</text><rect x="18" y="166" width="144" height="28" rx="6" fill="#FFFFFF" stroke="#DCD8CE" stroke-width="1"/><rect x="28" y="177" width="70" height="6" rx="3" fill="#E9E6DE"/><rect x="18" y="200" width="144" height="28" rx="6" fill="#FFFFFF" stroke="#DCD8CE" stroke-width="1"/><rect x="28" y="211" width="90" height="6" rx="3" fill="#E9E6DE"/></g><path d="M182 165.0 l12 0" stroke="#4A5B6E" stroke-width="2.5"/><path d="M192 160.0 l6 5 l-6 5" fill="none" stroke="#4A5B6E" stroke-width="2.5"/></svg><figcaption>左上の <b>☰</b> → <b>設定</b> → <b>通知をオン</b>。これで1か所目は完了です。続けて2か所目も忘れずに。</figcaption></figure>
+
+    <h3 class="mini2">2か所目：スマホ本体の設定</h3>
+    <ol class="steps">
+      <li>スマホの<b>「設定」アプリ</b>から、Google Chatの通知の画面を開きます。
         <span class="note">iPhone：設定 → 通知 → Google Chat<br>Android：設定 → アプリ → Google Chat → 通知</span></li>
       <li>「通知を許可」をオンにし、<b>ロック画面にも表示</b>されるようにします。</li>
       <li>音とバイブレーションもオンにしておくと安心です。</li>
     </ol>
-    <figure class="mock"><svg viewBox="0 0 378 330" role="img" aria-label="チャットアプリの設定から通知をオンにする図" xmlns="http://www.w3.org/2000/svg" font-family="inherit"><g transform="translate(0,0)"><rect x="2" y="2" width="176" height="326" rx="22" fill="#16283C"/><rect x="10" y="26" width="160" height="286" rx="6" fill="#FAFAF7"/><rect x="70" y="11" width="40" height="5" rx="3" fill="#0E1A28"/><circle cx="30" cy="216" r="8" fill="#E9E6DE"/><rect x="44" y="210" width="90" height="6" rx="3" fill="#E9E6DE"/><rect x="44" y="220" width="60" height="6" rx="3" fill="#E9E6DE"/><circle cx="30" cy="242" r="8" fill="#E9E6DE"/><rect x="44" y="236" width="90" height="6" rx="3" fill="#E9E6DE"/><rect x="44" y="246" width="60" height="6" rx="3" fill="#E9E6DE"/><circle cx="30" cy="268" r="8" fill="#E9E6DE"/><rect x="44" y="262" width="90" height="6" rx="3" fill="#E9E6DE"/><rect x="44" y="272" width="60" height="6" rx="3" fill="#E9E6DE"/><rect x="18" y="40" width="144" height="150" rx="8" fill="#FFFFFF" stroke="#DCD8CE" stroke-width="1"/><circle cx="36" cy="64" r="10" fill="#2E6B4F"/><text x="36" y="68" font-size="10" fill="#fff" font-weight="700" text-anchor="middle">芸</text><text x="52" y="61" font-size="10.5" fill="#16283C" font-weight="700" text-anchor="start">お仕事用（芸名）</text><line x1="18" y1="84" x2="162" y2="84" stroke="#DCD8CE"/><text x="30" y="108" font-size="11" fill="#16283C" font-weight="700" text-anchor="start">⚙ 設定</text><rect x="22" y="92" width="136" height="24" rx="8" fill="none" stroke="#E8B647" stroke-width="3.5"/><rect x="67.5" y="120" width="45" height="19" rx="9" fill="#E8B647"/><text x="90.0" y="133.5" font-size="10.5" fill="#16283C" font-weight="700" text-anchor="middle">①設定</text><text x="30" y="164" font-size="10" fill="#4A5B6E" font-weight="400" text-anchor="start">ヘルプ</text></g><g transform="translate(198,0)"><rect x="2" y="2" width="176" height="326" rx="22" fill="#16283C"/><rect x="10" y="26" width="160" height="286" rx="6" fill="#FAFAF7"/><rect x="70" y="11" width="40" height="5" rx="3" fill="#0E1A28"/><rect x="10" y="26" width="160" height="34" rx="6" fill="#F1EFE9"/><text x="22" y="48" font-size="11.5" fill="#16283C" font-weight="700" text-anchor="start">設定</text><text x="22" y="80" font-size="10" fill="#4A5B6E" font-weight="400" text-anchor="start">お仕事用（芸名）</text><rect x="18" y="90" width="144" height="34" rx="6" fill="#FFFFFF" stroke="#DCD8CE" stroke-width="1"/><text x="28" y="111" font-size="11.5" fill="#16283C" font-weight="700" text-anchor="start">通知</text><rect x="118" y="99" width="36" height="18" rx="9" fill="#2E6B4F"/><circle cx="145" cy="108" r="7" fill="#fff"/><text x="100" y="111" font-size="9.5" fill="#2E6B4F" font-weight="700" text-anchor="middle">オン</text><rect x="14" y="86" width="152" height="42" rx="8" fill="none" stroke="#E8B647" stroke-width="3.5"/><rect x="51.0" y="134" width="78" height="19" rx="9" fill="#E8B647"/><text x="90.0" y="147.5" font-size="10.5" fill="#16283C" font-weight="700" text-anchor="middle">②オンにする</text><rect x="18" y="166" width="144" height="28" rx="6" fill="#FFFFFF" stroke="#DCD8CE" stroke-width="1"/><rect x="28" y="177" width="70" height="6" rx="3" fill="#E9E6DE"/><rect x="18" y="200" width="144" height="28" rx="6" fill="#FFFFFF" stroke="#DCD8CE" stroke-width="1"/><rect x="28" y="211" width="90" height="6" rx="3" fill="#E9E6DE"/></g><path d="M182 165.0 l12 0" stroke="#4A5B6E" stroke-width="2.5"/><path d="M192 160.0 l6 5 l-6 5" fill="none" stroke="#4A5B6E" stroke-width="2.5"/></svg><figcaption>ここまでがアプリの中の通知（上の1〜2）です。続けて<b>スマホ本体の設定</b>（上の3〜4）も忘れずに。</figcaption></figure>
 
 
     <details class="help">
@@ -762,7 +774,7 @@
       <label><input type="checkbox"><span>お仕事用のGoogleアカウントを用意した</span></label>
       <label><input type="checkbox"><span>スマホに追加した（元のアカウントも残っている）</span></label>
       <label><input type="checkbox"><span>Google Chatアプリを入れて、お仕事用アカウントに切り替えた</span></label>
-      <label><input type="checkbox"><span>通知をオンにした（アプリ・本体の両方）</span></label>
+      <label><input type="checkbox"><span>Google Chatの通知をオンにした（アプリの中・スマホ本体の両方）</span></label>
       <label><input type="checkbox"><span>スペース招待フォームからアドレスを送った</span></label>
       <label><input type="checkbox"><span>招待メールから「ミサキカク全体連絡」に参加した（a〜eは任意）</span></label>
       <label><input type="checkbox"><span>関係者登録フォームに入力した</span></label>
